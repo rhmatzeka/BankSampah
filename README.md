@@ -54,11 +54,6 @@ Untuk menjalankan proyek ini, Anda membutuhkan *web server* lokal (seperti XAMPP
 
 -----
 
-## 📷 Tampilan Website
-
-*(Sertakan tangkapan layar utama website Anda di folder `assets`.)*
-
------
 
 ## 🤝 Kontribusi
 
