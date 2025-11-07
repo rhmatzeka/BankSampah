@@ -28,7 +28,7 @@ Website ini adalah aplikasi web dinamis yang dibangun menggunakan tumpukan tekno
 | **Frontend** | **HTML5 & CSS3** | Struktur antarmuka dan penataan tampilan website. |
 | **Interaktivitas** | **JavaScript** | Menangani interaksi sisi klien, validasi, dan fungsi dinamis *frontend*. |
 | **Backend** | **PHP** | **Bahasa pemrogaman sisi server** untuk memproses data, logika bisnis, dan koneksi ke database. |
-| **Database** | **MySQL / MariaDB** (Asumsi) | Digunakan untuk menyimpan data nasabah, transaksi, dan harga sampah. |
+| **Database** | **MySQL / MariaDB** | Digunakan untuk menyimpan data nasabah, transaksi, dan harga sampah. |
 | **Hosting** | **Server Web (Apache/Nginx)** | Diperlukan untuk menjalankan skrip PHP dan database. |
 
 -----
