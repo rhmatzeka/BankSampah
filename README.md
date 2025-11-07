@@ -39,7 +39,7 @@ Untuk menjalankan proyek ini, Anda membutuhkan *web server* lokal (seperti XAMPP
 
 1.  **Kloning Repositori:**
     ```bash
-    git clone https://github.com/nama-organisasi/nama-repo-bank-sampah.git
+    git clone https://github.com/rhmatzeka/BankSampah.git
     ```
 2.  **Siapkan Database:**
       * Buat database baru (misal: `db_banksampah`).
