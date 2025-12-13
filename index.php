@@ -25,12 +25,8 @@ $tahunSekarang = date("Y");
   <title>Bank Sampah Anda</title>
   <link rel="website icon" type="png" href="assets/images/bsmam.png" />
   <link rel="stylesheet" href="assets/css/styles-index.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/feather-icons"></script>
-  <style>
-    /* ===== PUSATKAN TABEL DAN KONTEN PROFIL PENGURUS ===== */
-
-  </style>
 </head>
 <body>
   <!-- Navbar -->
@@ -501,11 +497,8 @@ $tahunSekarang = date("Y");
                 // Tutup menu mobile setelah klik link dropdown
                 setTimeout(() => {
                     closeAllMenus();
-                }, 300);
-            }
-        });
-    });
-</script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 </html>
+
