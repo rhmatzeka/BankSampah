@@ -127,16 +127,8 @@ usort($transaksi, function($a, $b) {
         </div>
 
         <div class="quick-actions">
-          <h3>Aksi Cepat</h3>
-          <div class="actions-grid">
-            <a href="../controller/setoranController.php" class="action-btn primary">
-              <i data-feather="plus-circle"></i>
-              <span>Tambah Setoran</span>
-            </a>
-            <a href="../controller/penarikanController.php" class="action-btn secondary">
-              <i data-feather="arrow-up"></i>
-              <span>Penarikan Saldo</span>
-            </a>
+          <h3>Riwayat</h3>
+          
             <button class="action-btn info" onclick="showSection('riwayat')">
               <i data-feather="list"></i>
               <span>Lihat Riwayat</span>
@@ -176,10 +168,10 @@ usort($transaksi, function($a, $b) {
                 <?php else: ?>
                   <?php foreach ($transaksi as $trx): ?>
                     <tr class="<?php echo $trx['tipe'] == 'Setoran' ? 'setoran-row' : 'penarikan-row'; ?>">
-                      <td class="date-cell">
+                      <td class="date-cell" data-label="Tanggal">
                         <?php echo date("d M Y", strtotime($trx['tanggal'])); ?>
                       </td>
-                      <td class="type-cell">
+                      <td class="type-cell" data-label="Tipe">
                         <?php if ($trx['tipe'] == 'Setoran'): ?>
                           <span class="badge badge-success">
                             <i data-feather="arrow-down-circle"></i>
@@ -192,7 +184,7 @@ usort($transaksi, function($a, $b) {
                           </span>
                         <?php endif; ?>
                       </td>
-                      <td class="detail-cell">
+                      <td class="detail-cell" data-label="Detail">
                         <?php 
                         if ($trx['tipe'] == 'Setoran') {
                             echo '<strong>' . htmlspecialchars($trx['nama_jenis']) . '</strong><br>' .
@@ -202,7 +194,7 @@ usort($transaksi, function($a, $b) {
                         }
                         ?>
                       </td>
-                      <td class="nominal-cell">
+                      <td class="nominal-cell" data-label="Nominal">
                         <?php 
                         if ($trx['tipe'] == 'Setoran') {
                             echo '<span class="nominal positive">+ Rp ' . number_format($trx['nominal'], 0, ',', '.') . '</span>';
