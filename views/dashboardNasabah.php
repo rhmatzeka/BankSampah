@@ -60,132 +60,202 @@ usort($transaksi, function($a, $b) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard Nasabah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/nasabah.css">
+  <link rel="stylesheet" href="../assets/css/dashboard-nasabah.css">
   <link rel="website icon" type="png" href="../assets/images/bsmam.png" />
+  <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
 
 <?php include '../includes/headerNasabah.php'; ?>
 
-  <div class="content">
-    <!-- Dashboard -->
-    <section id="dashboard" class="active">
-      <h2>Hallo <?= htmlspecialchars($_SESSION['username']); ?>!</h2>
-      <div class="saldo-card">
-        <p class="saldo-label">Saldo Anda</p>
-        <h1 class="saldo-amount">Rp <?= number_format($saldo, 0, ',', '.'); ?></h1>
-      </div>
-    </section>
+  <div class="dashboard-nasabah">
+    <div class="dashboard-nav">
+      <button class="nav-btn active" id="btn-dashboard" onclick="showSection('dashboard')">
+        <i data-feather="home"></i>
+        <span>Dashboard</span>
+      </button>
+      <button class="nav-btn" id="btn-riwayat" onclick="showSection('riwayat')">
+        <i data-feather="history"></i>
+        <span>Riwayat Transaksi</span>
+      </button>
+      <button class="nav-btn btn-logout" onclick="window.location.href='../logout.php'">
+        <i data-feather="log-out"></i>
+        <span>Logout</span>
+      </button>
+    </div>
 
-    <!-- Riwayat -->
-    <section id="riwayat">
-      <h2>Riwayat Transaksi</h2>
-      <table>
-        <thead>
-            <tr>
-                <th>Tanggal</th>
-                <th>Jenis Transaksi</th>
-                <th>Detail</th>
-                <th>Nominal (Rp)</th>
-            </tr>
-        </thead>
-        <tbody>
-            <?php if (empty($transaksi)): ?>
-              <tr><td colspan="4" style="text-align:center;">Belum ada transaksi</td></tr>
-            <?php else: ?>
-              <?php foreach ($transaksi as $trx): ?>
+    <div class="dashboard-main">
+      <!-- Dashboard Section -->
+      <section id="dashboard" class="section active">
+        <div class="section-header">
+          <h1>Selamat Datang, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h1>
+          <p class="subtitle">Kelola akun dan lihat riwayat transaksi Anda</p>
+        </div>
+
+        <div class="saldo-cards">
+          <div class="saldo-card main-card">
+            <div class="card-icon">
+              <i data-feather="credit-card"></i>
+            </div>
+            <div class="card-content">
+              <p class="card-label">Saldo Anda</p>
+              <h2 class="saldo-amount">Rp <?php echo number_format($saldo, 0, ',', '.'); ?></h2>
+            </div>
+          </div>
+
+          <div class="saldo-card info-card">
+            <div class="card-icon">
+              <i data-feather="arrow-down-circle"></i>
+            </div>
+            <div class="card-content">
+              <p class="card-label">Total Setoran</p>
+              <h3 class="card-value">Rp <?php echo number_format($total_setor, 0, ',', '.'); ?></h3>
+            </div>
+          </div>
+
+          <div class="saldo-card warning-card">
+            <div class="card-icon">
+              <i data-feather="arrow-up-circle"></i>
+            </div>
+            <div class="card-content">
+              <p class="card-label">Total Penarikan</p>
+              <h3 class="card-value">Rp <?php echo number_format($total_tarik, 0, ',', '.'); ?></h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-actions">
+          <h3>Aksi Cepat</h3>
+          <div class="actions-grid">
+            <a href="../controller/setoranController.php" class="action-btn primary">
+              <i data-feather="plus-circle"></i>
+              <span>Tambah Setoran</span>
+            </a>
+            <a href="../controller/penarikanController.php" class="action-btn secondary">
+              <i data-feather="arrow-up"></i>
+              <span>Penarikan Saldo</span>
+            </a>
+            <button class="action-btn info" onclick="showSection('riwayat')">
+              <i data-feather="list"></i>
+              <span>Lihat Riwayat</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Riwayat Section -->
+      <section id="riwayat" class="section">
+        <div class="section-header">
+          <h1>Riwayat Transaksi</h1>
+          <p class="subtitle">Daftar lengkap semua transaksi Anda</p>
+        </div>
+
+        <div class="table-card">
+          <div class="table-wrapper">
+            <table class="transaction-table">
+              <thead>
                 <tr>
-                  <td><?= htmlspecialchars($trx['tanggal']); ?></td>
-                  <td>
-                      <?php if ($trx['tipe'] == 'Setoran'): ?>
-                          <span style="color: green; font-weight: bold;">Setoran</span>
-                      <?php else: ?>
-                          <span style="color: red; font-weight: bold;">Penarikan</span>
-                      <?php endif; ?>
-                  </td>
-                  <td>
-                      <?php 
-                      if ($trx['tipe'] == 'Setoran') {
-                          echo htmlspecialchars($trx['nama_jenis']) . ' (' . htmlspecialchars($trx['berat_kg']) . ' Kg)';
-                      } else {
-                          echo 'Metode: ' . htmlspecialchars($trx['nama_jenis']); // nama_jenis berisi metode untuk penarikan
-                      }
-                      ?>
-                  </td>
-                  <td style="text-align: right;">
-                      <?php 
-                      if ($trx['tipe'] == 'Setoran') {
-                          echo '+ ' . number_format($trx['nominal'], 0, ',', '.');
-                      } else {
-                          echo '- ' . number_format($trx['nominal'], 0, ',', '.');
-                      }
-                      ?>
-                  </td>
+                  <th>Tanggal</th>
+                  <th>Jenis Transaksi</th>
+                  <th>Detail</th>
+                  <th>Nominal</th>
                 </tr>
-              <?php endforeach; ?>
-            <?php endif; ?>
-        </tbody>
-      </table>
-    </section>
-    <br>
-    <button type="button" 
-        onclick="window.location.href='../logout.php'" 
-        style="
-            background-color: #FF0000; /* Warna merah */
-            color: #FFFFFF;           /* Warna teks putih */
-            padding: 10px 25px;       /* Padding atas/bawah & kiri/kanan */
-            border: none;             /* Hapus border */
-            border-radius: 8px;       /* Sudut melengkung */
-            font-family: 'Poppins', sans-serif; /* Font */
-            font-size: 15px;          /* Ukuran font */
-            font-weight: 500;         /* Ketebalan font */
-            cursor: pointer;          /* Kursor tangan */
-            text-align: center;       /* Teks di tengah */
-            text-decoration: none;    /* Hapus garis bawah */
-            display: inline-block;    /* Agar padding berfungsi */
-            margin-top: 20px;         /* Jarak dari atas (opsional) */
-        ">
-    Logout
-</button>
+              </thead>
+              <tbody>
+                <?php if (empty($transaksi)): ?>
+                  <tr class="empty-row">
+                    <td colspan="4">
+                      <div class="empty-state">
+                        <i data-feather="inbox"></i>
+                        <p>Belum ada transaksi</p>
+                      </div>
+                    </td>
+                  </tr>
+                <?php else: ?>
+                  <?php foreach ($transaksi as $trx): ?>
+                    <tr class="<?php echo $trx['tipe'] == 'Setoran' ? 'setoran-row' : 'penarikan-row'; ?>">
+                      <td class="date-cell">
+                        <?php echo date("d M Y", strtotime($trx['tanggal'])); ?>
+                      </td>
+                      <td class="type-cell">
+                        <?php if ($trx['tipe'] == 'Setoran'): ?>
+                          <span class="badge badge-success">
+                            <i data-feather="arrow-down-circle"></i>
+                            Setoran
+                          </span>
+                        <?php else: ?>
+                          <span class="badge badge-warning">
+                            <i data-feather="arrow-up-circle"></i>
+                            Penarikan
+                          </span>
+                        <?php endif; ?>
+                      </td>
+                      <td class="detail-cell">
+                        <?php 
+                        if ($trx['tipe'] == 'Setoran') {
+                            echo '<strong>' . htmlspecialchars($trx['nama_jenis']) . '</strong><br>' .
+                                 '<span class="text-muted">' . htmlspecialchars($trx['berat_kg']) . ' Kg</span>';
+                        } else {
+                            echo '<strong>Metode: ' . htmlspecialchars($trx['nama_jenis']) . '</strong>';
+                        }
+                        ?>
+                      </td>
+                      <td class="nominal-cell">
+                        <?php 
+                        if ($trx['tipe'] == 'Setoran') {
+                            echo '<span class="nominal positive">+ Rp ' . number_format($trx['nominal'], 0, ',', '.') . '</span>';
+                        } else {
+                            echo '<span class="nominal negative">- Rp ' . number_format($trx['nominal'], 0, ',', '.') . '</span>';
+                        }
+                        ?>
+                      </td>
+                    </tr>
+                  <?php endforeach; ?>
+                <?php endif; ?>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
   </div>
 
-      <?php include '../includes/footer.php'; ?>
-
+  <?php include '../includes/footer.php'; ?>
 
   <script>
+    feather.replace();
+
     function showSection(id) {
-        // Sembunyikan semua section & nonaktifkan semua tombol nav-btn
-        document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
-        document.querySelectorAll(".nav-btn").forEach(btn => btn.classList.remove("active"));
-        
-        // Tampilkan section yang dipilih
-        const sectionToShow = document.getElementById(id);
-        if (sectionToShow) {
-            sectionToShow.classList.add("active");
-        } else {
-        }
-        
-        // Aktifkan tombol
-        const buttonToActivate = document.getElementById('btn-' + id); 
-        if (buttonToActivate) {
-            buttonToActivate.classList.add("active");
-        } else {
-        }
+      // Hide all sections & deactivate all nav-btn
+      document.querySelectorAll(".section").forEach(sec => sec.classList.remove("active"));
+      document.querySelectorAll(".nav-btn").forEach(btn => btn.classList.remove("active"));
+      
+      // Show selected section
+      const sectionToShow = document.getElementById(id);
+      if (sectionToShow) {
+        sectionToShow.classList.add("active");
+      }
+      
+      // Activate button
+      const buttonToActivate = document.getElementById('btn-' + id); 
+      if (buttonToActivate) {
+        buttonToActivate.classList.add("active");
+      }
     }
 
-    // Kode ini akan berjalan HANYA SEKALI
+    // Initialize section on page load
     window.addEventListener('DOMContentLoaded', (event) => {
-        
-        const urlParams = new URLSearchParams(window.location.search);
-        const sectionParam = urlParams.get('section');
+      const urlParams = new URLSearchParams(window.location.search);
+      const sectionParam = urlParams.get('section');
 
-        // Tentukan section mana yang harus ditampilkan pertama kali
-        let initialSection = 'dashboard';
-        if (sectionParam === 'riwayat') {
-            initialSection = 'riwayat';
-        } 
-        showSection(initialSection);
+      let initialSection = 'dashboard';
+      if (sectionParam === 'riwayat') {
+        initialSection = 'riwayat';
+      } 
+      showSection(initialSection);
     });
-</script>
+  </script>
 </body>
 </html>
