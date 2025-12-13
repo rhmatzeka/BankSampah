@@ -1,8 +1,8 @@
 <?php
-$host = "sql101.infinityfree.com";
-$user = "if0_40315014";
-$pass = "IxeCmqGR1v4rQw";
-$db   = "IxeCmqGR1v4rQw";
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "db_banksampah";
 
 $conn = new mysqli($host, $user, $pass, $db);
 
