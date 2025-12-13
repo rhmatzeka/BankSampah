@@ -62,100 +62,153 @@ $tahunSekarang = date("Y");
   <section class="hero">
     <div class="hero-content">
       <div class="hero-text">
-        <h2>Ubah Sampah Jadi Rupiah, Bantu Lingkungan Tercinta</h2>
+        <h2>Ubah Sampah Menjadi Rupiah</h2>
+        <p style="font-size: 17px; margin-bottom: 15px;">Bergabunglah dengan kami dalam misi menjaga lingkungan sambil mendapatkan keuntungan ekonomi. Setiap sampah Anda adalah investasi untuk masa depan yang lebih baik.</p>
         <a href="register.php"><button class="cta-btn">Gabung Sekarang</button></a>
       </div>
-      <img src="assets/images/logobs1.jpg" alt="Bank Sampah" class="hero-image">
+      <div class="hero-image">
+        <img src="assets/images/logobs1.jpg" alt="Bank Sampah">
+      </div>
     </div>
   </section>
 
   <!-- Tentang Kami -->
   <section class="about" id="About">
-    <h2>Tentang Kami</h2>
+    <h2>Tentang Bank Sampah Migunani Asri Madani</h2>
     <p>
-      Bank Sampah Migunani Asri Madani adalah sebuah organisasi masyarakat yang aktif dalam pengelolaan limbah dengan melibatkan partisipasi publik. Kami hadir sebagai alternatif praktis untuk mengurangi akumulasi sampah melalui sistem yang mirip dengan perbankan, di mana masyarakat dapat menyimpan limbah yang masih memiliki nilai jual.
+      Kami adalah organisasi masyarakat yang berkomitmen dalam pengelolaan limbah berkelanjutan. Melalui sistem seperti perbankan, kami membantu masyarakat mengubah sampah menjadi aset bernilai ekonomi sambil menjaga kelestarian lingkungan.
     </p>
+    
     <div class="visi-misi">
       <div class="visi">
-        <h3>Visi</h3>
-        <p>"Mewujudkan lingkungan bersih, sehat, dan berkelanjutan melalui pengelolaan sampah yang bernilai ekonomi."</p>
+        <h3>🎯 Visi</h3>
+        <p>Mewujudkan lingkungan bersih, sehat, dan berkelanjutan melalui pengelolaan sampah yang bernilai ekonomi.</p>
       </div>
       <div class="misi">
-        <h3>Misi</h3>
-        <p>1.Meningkatkan kesadaran masyarakat akan pentingnya memilah dan mengelola sampah. <br>
-
-          2.Mengubah sampah menjadi sumber daya yang bermanfaat dan bernilai jual. <br>
-
-          3.Mendorong partisipasi aktif warga dalam menjaga kebersihan lingkungan. <br>
-
-          4.Menjalin kerja sama dengan pemerintah dan mitra dalam pengelolaan sampah berkelanjutan.</p>
+        <h3>📋 Misi Kami</h3>
+        <ul style="text-align: left; color: var(--text-light); font-size: 13px;">
+          <li style="margin-bottom: 8px;">Meningkatkan kesadaran masyarakat tentang pentingnya pemilahan sampah</li>
+          <li style="margin-bottom: 8px;">Mengubah sampah menjadi sumber daya bernilai ekonomi</li>
+          <li style="margin-bottom: 8px;">Mendorong partisipasi aktif dalam menjaga kebersihan lingkungan</li>
+          <li>Menjalin kerja sama dengan pemerintah dan mitra strategis</li>
+        </ul>
       </div>
     </div>
 
-    <h2>Profil Pengurus Bank Sampah Migunani Asri Madani</h2>
-    <div class="struktur-text">
-        <table class="profil">
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/1.png" alt="">
-    <p>PURWONO <br> PEMBINA </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/2.png" alt="">
-    <p>BAMBANG SETYO TRIWIYANTO<br> PEMBINA </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/3.png" alt="">
-    <p>NURHILALUDIN <br> PEMBINA </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/4.png" alt="">
-    <p>VIVI FITRIANI <br> KETUA </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/5.png" alt="">
-    <p>SHINTA DEWI <br> SEKRETARIS </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/7.png" alt="">
-    <p>SUPRAMININGSIH  <br> BENDAHARA </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/6.png" alt="">
-    <p>CHRISTINA IKA ANDRIWARINI  <br> ANGGOTA(PENIMBANGAN) </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/11.png" alt="">
-    <p>ROHAYAH <br> ANGGOTA(PENIMBANGAN) </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/12.png" alt="">
-    <p>YANI ASTUTI  <br> ANGGOTA(PENIMBANGAN) </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/16.png" alt="">
-    <p>SISTI IRAWATI <br> ANGGOTA(PENIMBANGAN) </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/17.png" alt="">
-    <p>NITA LESTARI YANTI <br> ANGGOTA(PENIMBANGAN) </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/8.png" alt="">
-    <p>ISTININGSIH RAHAYU  <br> ANGGOTA(PENCATATAN) </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/9.png" alt="">
-    <p>ATI KARMILA  <br> ANGGOTA(PENCATATAN) </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/10.png" alt="">
-    <p>YATUN <br> ANGGOTA(PENCATATAN)  </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/13.png" alt="">
-    <p>SITI AINUN RANGKUTI  <br> ANGGOTA(PENCATATAN) </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/15.png" alt="">
-    <p>TRI DATI NINGSIH <br> ANGGOTA(PENCATATAN) </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/14.png" alt="">
-    <p>KARTIKA <br> ANGGOTA(PEMILAHAN) </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/18.png" alt="">
-    <p>YULIANSIH <br> ANGGOTA </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/19.png" alt="">
-    <p>TARMINI <br> ANGGOTA </p></td>
-                <td class="col-3" style="margin-left: 30px;"><img src="assets/images/profil/20.png" alt="">
-    <p>IDA NURSANTI <br> ANGGOTA </p></td>
-            </tr>
-            <tr>
-                <td class="col-1" style="margin-left: 30px;"><img src="assets/images/profil/21.png" alt="">
-    <p>IDA NURSANTI <br> ANGGOTA </p></td>
-                <td class="col-2" style="margin-left: 30px;"><img src="assets/images/profil/22.png" alt="">
-    <p>RAMTONO <br> ANGGOTA(TIDAK TETAP) </p></td>
-            </tr>
-        </table>
+    <h2>Tim Pengurus Bank Sampah</h2>
+    <p style="color: var(--text-light); margin-bottom: 30px; text-align: center; font-size: 14px;">Tim profesional yang berdedikasi untuk mengelola program bank sampah dengan transparan dan bertanggung jawab.</p>
+    
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="assets/images/profil/1.png" alt="PURWONO">
+        <h4>PURWONO</h4>
+        <p class="role">Pembina</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/2.png" alt="BAMBANG SETYO TRIWIYANTO">
+        <h4>BAMBANG SETYO TRIWIYANTO</h4>
+        <p class="role">Pembina</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/3.png" alt="NURHILALUDIN">
+        <h4>NURHILALUDIN</h4>
+        <p class="role">Pembina</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/4.png" alt="VIVI FITRIANI">
+        <h4>VIVI FITRIANI</h4>
+        <p class="role">Ketua</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/5.png" alt="SHINTA DEWI">
+        <h4>SHINTA DEWI</h4>
+        <p class="role">Sekretaris</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/7.png" alt="SUPRAMININGSIH">
+        <h4>SUPRAMININGSIH</h4>
+        <p class="role">Bendahara</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/6.png" alt="CHRISTINA IKA ANDRIWARINI">
+        <h4>CHRISTINA IKA ANDRIWARINI</h4>
+        <p class="role">Penimbangan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/11.png" alt="ROHAYAH">
+        <h4>ROHAYAH</h4>
+        <p class="role">Penimbangan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/12.png" alt="YANI ASTUTI">
+        <h4>YANI ASTUTI</h4>
+        <p class="role">Penimbangan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/16.png" alt="SISTI IRAWATI">
+        <h4>SISTI IRAWATI</h4>
+        <p class="role">Penimbangan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/17.png" alt="NITA LESTARI YANTI">
+        <h4>NITA LESTARI YANTI</h4>
+        <p class="role">Penimbangan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/8.png" alt="ISTININGSIH RAHAYU">
+        <h4>ISTININGSIH RAHAYU</h4>
+        <p class="role">Pencatatan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/9.png" alt="ATI KARMILA">
+        <h4>ATI KARMILA</h4>
+        <p class="role">Pencatatan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/10.png" alt="YATUN">
+        <h4>YATUN</h4>
+        <p class="role">Pencatatan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/13.png" alt="SITI AINUN RANGKUTI">
+        <h4>SITI AINUN RANGKUTI</h4>
+        <p class="role">Pencatatan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/15.png" alt="TRI DATI NINGSIH">
+        <h4>TRI DATI NINGSIH</h4>
+        <p class="role">Pencatatan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/14.png" alt="KARTIKA">
+        <h4>KARTIKA</h4>
+        <p class="role">Pemilahan</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/18.png" alt="YULIANSIH">
+        <h4>YULIANSIH</h4>
+        <p class="role">Anggota</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/19.png" alt="TARMINI">
+        <h4>TARMINI</h4>
+        <p class="role">Anggota</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/20.png" alt="IDA NURSANTI">
+        <h4>IDA NURSANTI</h4>
+        <p class="role">Anggota</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/21.png" alt="IDA NURSANTI">
+        <h4>IDA NURSANTI</h4>
+        <p class="role">Anggota</p>
+      </div>
+      <div class="team-card">
+        <img src="assets/images/profil/22.png" alt="RAMTONO">
+        <h4>RAMTONO</h4>
+        <p class="role">Anggota (Tidak Tetap)</p>
+      </div>
     </div>
 
     <!-- Struktur Carousel -->
@@ -190,26 +243,32 @@ $tahunSekarang = date("Y");
     </div>
   </section>
 
-  <!-- Cara Kerja -->
+  <!-- Cara Kerja Section -->
   <section class="steps" id="Steps">
-    <h2>Cara Kerjanya?</h2>
-    <div class="step-container">
-      <div class="step">
-        <img src="assets/images/logobs9.png" alt="">
-        <p>1. Kumpulkan Sampah</p>
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 5%;">
+      <h2>Bagaimana Cara Kerjanya?</h2>
+      <p style="color: var(--text-light); margin-bottom: 40px; font-size: 15px;">Proses yang mudah dan transparan untuk membantu Anda menukar sampah dengan uang tunai</p>
+      
+      <div class="step-container">
+        <div class="step">
+          <img src="assets/images/logobs9.png" alt="Kumpulkan Sampah">
+          <p>📦 Kumpulkan Sampah</p>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Kumpulkan sampah yang masih bernilai jual dengan hati-hati</p>
+        </div>
+        <div class="step">
+          <img src="assets/images/logobs8.png" alt="Timbang">
+          <p>⚖️ Timbang di Bank Sampah</p>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Bawa ke bank sampah kami untuk ditimbang dan diverifikasi</p>
+        </div>
+        <div class="step">
+          <img src="assets/images/logobs7.png" alt="Terima Saldo">
+          <p>💰 Dapatkan Saldo Rupiah</p>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Terima saldo langsung ke rekening atau tunai</p>
+        </div>
       </div>
-      <div class="step">
-        <img src="assets/images/logobs8.png" alt="">
-        <p>2. Timbang di Bank Sampah</p>
-      </div>
-      <div class="step">
-        <img src="assets/images/logobs7.png" alt="">
-        <p>3. Dapatkan Saldo Rupiah</p>
-      </div>
-    </div>
 
-    <h3>Sampah Apa Saja yang Diterima?</h3>
-    <div class="table-container">
+      <h3>Daftar Harga Sampah yang Kami Terima</h3>
+      <div class="table-container">
         <table>
           <thead>
             <tr>
@@ -226,20 +285,21 @@ $tahunSekarang = date("Y");
               <?php foreach ($jenis_sampah_list as $sampah): ?>
                 <tr>
                   <td><?php echo htmlspecialchars($sampah['nama_jenis']); ?></td>
-                  <td><?php echo number_format($sampah['harga_per_kg'], 0, ',', '.'); ?></td>
+                  <td>Rp <?php echo number_format($sampah['harga_per_kg'], 0, ',', '.'); ?></td>
                 </tr>
               <?php endforeach; ?>
             <?php endif; ?>
           </tbody>
         </table>
-    </div>
+      </div>
 
-    <div id="paginationControls" class="pagination-controls">
-        <button id="prevButton" disabled>« Previous</button>
+      <div id="paginationControls" class="pagination-controls">
+        <button id="prevButton" disabled>← Sebelumnya</button>
         <span id="pageInfo" class="page-info">Halaman 1 dari 1</span>
-        <button id="nextButton" disabled>Next »</button>
+        <button id="nextButton" disabled>Selanjutnya →</button>
+      </div>
     </div>
-    </section>
+  </section>
 
   <!-- Footer -->
   <footer class="main-footer">
