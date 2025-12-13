@@ -34,13 +34,14 @@ body {
   width: 250px;
   background: var(--white);
   border-right: 1px solid var(--border);
-  padding: 30px 0;
+  padding: 20px 0;
   position: sticky;
   top: 0;
   height: fit-content;
   max-height: 100vh;
   display: flex;
   flex-direction: column;
+  gap: 0;
 }
 
 .nav-btn {
@@ -55,7 +56,7 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin: 4px 0;
+  margin: 0;
 }
 
 .nav-btn i {
@@ -79,6 +80,10 @@ body {
 .nav-btn.btn-logout {
   margin-top: auto;
   color: #dc2626;
+  border-top: 1px solid var(--border);
+  border-left: none !important;
+  padding-left: 24px !important;
+  margin-top: auto;
 }
 
 .nav-btn.btn-logout:hover {
@@ -516,11 +521,14 @@ body {
     border-right: none;
     border-bottom: 1px solid var(--border);
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
     height: auto;
     max-height: none;
     position: static;
+    gap: 0;
   }
 
   .nav-btn {
@@ -528,6 +536,9 @@ body {
     margin: 0;
     border-left: none;
     border-bottom: 3px solid transparent;
+    flex: 1;
+    justify-content: center;
+    gap: 8px;
   }
 
   .nav-btn.active {
@@ -537,6 +548,15 @@ body {
 
   .nav-btn.btn-logout {
     margin-top: 0;
+    border-top: none;
+    border-left: 1px solid var(--border);
+    border-bottom: 3px solid transparent;
+    background: transparent;
+  }
+
+  .nav-btn.btn-logout:hover {
+    background: #fee2e2;
+    color: #dc2626;
   }
 
   .dashboard-main {
@@ -609,12 +629,15 @@ body {
 
 @media (max-width: 480px) {
   .dashboard-nav {
-    grid-template-columns: repeat(2, 1fr);
+    flex-direction: row;
+    gap: 0;
   }
 
   .nav-btn {
     padding: 10px 12px;
     font-size: 12px;
+    flex: 1;
+    justify-content: center;
   }
 
   .nav-btn i {
@@ -628,6 +651,7 @@ body {
 
   .nav-btn.btn-logout span {
     display: inline;
+  }
   }
 
   .dashboard-main {
