@@ -168,10 +168,10 @@ usort($transaksi, function($a, $b) {
                 <?php else: ?>
                   <?php foreach ($transaksi as $trx): ?>
                     <tr class="<?php echo $trx['tipe'] == 'Setoran' ? 'setoran-row' : 'penarikan-row'; ?>">
-                      <td class="date-cell" data-label="Tanggal">
+                      <td class="date-cell">
                         <?php echo date("d M Y", strtotime($trx['tanggal'])); ?>
                       </td>
-                      <td class="type-cell" data-label="Tipe">
+                      <td class="type-cell">
                         <?php if ($trx['tipe'] == 'Setoran'): ?>
                           <span class="badge badge-success">
                             <i data-feather="arrow-down-circle"></i>
@@ -184,7 +184,7 @@ usort($transaksi, function($a, $b) {
                           </span>
                         <?php endif; ?>
                       </td>
-                      <td class="detail-cell" data-label="Detail">
+                      <td class="detail-cell">
                         <?php 
                         if ($trx['tipe'] == 'Setoran') {
                             echo '<strong>' . htmlspecialchars($trx['nama_jenis']) . '</strong><br>' .
@@ -194,7 +194,7 @@ usort($transaksi, function($a, $b) {
                         }
                         ?>
                       </td>
-                      <td class="nominal-cell" data-label="Nominal">
+                      <td class="nominal-cell">
                         <?php 
                         if ($trx['tipe'] == 'Setoran') {
                             echo '<span class="nominal positive">+ Rp ' . number_format($trx['nominal'], 0, ',', '.') . '</span>';
@@ -215,6 +215,9 @@ usort($transaksi, function($a, $b) {
   </div>
 
   <?php include '../includes/footer.php'; ?>
+
+  </div>
+  </div>
 
   <script>
     feather.replace();
