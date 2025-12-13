@@ -342,11 +342,13 @@ body {
 
 .table-wrapper {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .transaction-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: auto;
 }
 
 .transaction-table thead {
@@ -367,23 +369,19 @@ body {
 }
 
 .transaction-table th:first-child {
-  width: 15%;
-  min-width: 110px;
+  width: 12%;
 }
 
 .transaction-table th:nth-child(2) {
-  width: 20%;
-  min-width: 120px;
+  width: 15%;
 }
 
 .transaction-table th:nth-child(3) {
-  width: 35%;
-  min-width: 150px;
+  width: 40%;
 }
 
 .transaction-table th:nth-child(4) {
-  width: 30%;
-  min-width: 140px;
+  width: 18%;
   text-align: right;
 }
 
@@ -410,14 +408,12 @@ body {
 .date-cell {
   color: var(--text-light);
   font-size: 13px;
-  width: 15%;
-  min-width: 110px;
+  width: 12%;
 }
 
 .type-cell {
   text-align: left;
-  width: 20%;
-  min-width: 120px;
+  width: 15%;
 }
 
 .badge {
@@ -428,7 +424,7 @@ body {
   border-radius: 20px;
   font-size: 12px;
   font-weight: 600;
-  white-space: nowrap;
+  flex-wrap: nowrap;
 }
 
 .badge i {
@@ -449,14 +445,13 @@ body {
 
 .detail-cell {
   font-size: 14px;
-  width: 35%;
-  min-width: 150px;
+  width: 40%;
 }
 
 .detail-cell strong {
   color: var(--primary);
   display: block;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
 }
 
 .text-muted {
@@ -467,8 +462,7 @@ body {
 .nominal-cell {
   text-align: right;
   font-weight: 700;
-  width: 30%;
-  min-width: 140px;
+  width: 18%;
 }
 
 .nominal {
@@ -561,28 +555,20 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .transaction-table {
-    min-width: 100%;
-  }
-
   .transaction-table th:first-child {
-    width: auto;
-    min-width: 90px;
+    width: 12%;
   }
 
   .transaction-table th:nth-child(2) {
-    width: auto;
-    min-width: 100px;
+    width: 15%;
   }
 
   .transaction-table th:nth-child(3) {
-    width: auto;
-    min-width: 120px;
+    width: 40%;
   }
 
   .transaction-table th:nth-child(4) {
-    width: auto;
-    min-width: 110px;
+    width: 18%;
   }
 
   .transaction-table th {
@@ -596,23 +582,19 @@ body {
   }
 
   .date-cell {
-    width: auto;
-    min-width: 90px;
+    width: 12%;
   }
 
   .type-cell {
-    width: auto;
-    min-width: 100px;
+    width: 15%;
   }
 
   .detail-cell {
-    width: auto;
-    min-width: 120px;
+    width: 40%;
   }
 
   .nominal-cell {
-    width: auto;
-    min-width: 110px;
+    width: 18%;
   }
 
   .badge {
