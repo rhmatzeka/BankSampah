@@ -6,7 +6,7 @@
 [](https://www.google.com/search?q=)
 [](https://opensource.org/licenses/MIT)
 
-Website resmi **Bank Sampah Migunani Asri Madani**. Platform ini dibangun untuk **digitalisasi penuh** manajemen bank sampah, meliputi pencatatan transaksi nasabah, pembaruan harga sampah *real-time*, hingga pelaporan keuangan. Proyek ini bertujuan untuk menciptakan sistem pengelolaan sampah yang transparan, akuntabel, dan efisien menggunakan teknologi web modern.
+Website resmi **Bank Sampah Migunani Asri Madani**. Platform ini dibangun untuk **digitalisasi penuh** manajemen bank sampah, meliputi pencatatan transaksi nasabah, pembaruan harga sampah *real-time*, hingga pelaporan keuangan. Proyek ini bertujuan untuk menciptakan sistem pengelolaan sampah yang transparan, akuntabel, dan efisien menggunakan teknologi web modernn.
 
 -----
 
