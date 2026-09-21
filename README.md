@@ -1,63 +1,51 @@
+# Bank Sampah Migunani Asri Madani
 
------
+The website for **Bank Sampah Migunani Asri Madani**, a community waste bank. At a waste bank, residents ("customers") drop off sorted recyclable waste, the waste is weighed and priced, and the money is saved to their account like a bank balance. This site handles all of that digitally.
 
-## ♻️ Website Bank Sampah Migunani Asri Madani
+## Features
 
-[](https://www.google.com/search?q=)
-[](https://opensource.org/licenses/MIT)
+**For admins**
 
-Website resmi **Bank Sampah Migunani Asri Madani**. Platform ini dibangun untuk **digitalisasi penuh** manajemen bank sampah, meliputi pencatatan transaksi nasabah, pembaruan harga sampah *real-time*, hingga pelaporan keuangan. Proyek ini bertujuan untuk menciptakan sistem pengelolaan sampah yang transparan, akuntabel, dan efisien menggunakan teknologi web modernn.
+- Manage **customers** and their accounts
+- Record **deposits**: waste type, weight, and value
+- Handle **withdrawals** from a customer's balance
+- Manage **waste types and prices**
+- Publish **news** and environmental tips
+- Register other admins
 
------
+**For customers**
 
-## 🎯 Tujuan Utama
+- Sign up and log in
+- See their **balance** and **transaction history**
+- Read the latest news and current waste prices
 
-  * **Manajemen Data Nasabah:** Mengelola data tabungan dan transaksi sampah setiap nasabah secara terpusat.
-  * **Transparansi Harga:** Menampilkan daftar harga jual beli sampah terbaru (dikelola melalui *backend*).
-  * **Aksesibilitas Informasi:** Menyediakan jadwal operasional, berita, dan edukasi lingkungan.
-  * **Laporan Keuangan:** Memfasilitasi pembuatan laporan dan rekapitulasi transaksi bank sampah.
+## Tech stack
 
------
+PHP (MVC structure, no framework), MySQL/MariaDB (mysqli), HTML, CSS, JavaScript
 
-## 🛠️ Teknologi yang Digunakan
+## Getting started
 
-Website ini adalah aplikasi web dinamis yang dibangun menggunakan tumpukan teknologi berikut:
+You need PHP 8 and MySQL or MariaDB (XAMPP or Laragon works well).
 
-| Kategori | Bahasa / Teknologi | Deskripsi |
-| :--- | :--- | :--- |
-| **Frontend** | **HTML5 & CSS3** | Struktur antarmuka dan penataan tampilan website. |
-| **Interaktivitas** | **JavaScript** | Menangani interaksi sisi klien, validasi, dan fungsi dinamis *frontend*. |
-| **Backend** | **PHP** | **Bahasa pemrogaman sisi server** untuk memproses data, logika bisnis, dan koneksi ke database. |
-| **Database** | **MySQL / MariaDB** | Digunakan untuk menyimpan data nasabah, transaksi, dan harga sampah. |
-| **Hosting** | **Server Web (Apache/Nginx)** | Diperlukan untuk menjalankan skrip PHP dan database. |
+1. Copy the project into your web server folder, for example `htdocs/BankSampah`.
+2. Create a database called `db_banksampah` and import `db_banksampah.sql`.
+3. Open `config/database.php` and set your database username and password.
+4. Visit http://localhost/BankSampah in your browser.
 
------
+A `Dockerfile` (PHP 8.2 + Apache) is also included if you prefer to run it in a container.
 
-## 💻 Instalasi dan Penggunaan
+## Project structure
 
-Untuk menjalankan proyek ini, Anda membutuhkan *web server* lokal (seperti XAMPP/Laragon) yang mendukung PHP dan MySQL.
+| Path | What it is |
+| --- | --- |
+| `index.php`, `login.php`, `register.php` | Home, login and sign-up pages |
+| `controller/` | Handles requests (customers, deposits, withdrawals, waste types, news, login) |
+| `models/` | Database queries |
+| `views/` | Admin and customer dashboards and management pages |
+| `includes/` | Shared header and footer |
+| `config/database.php` | Database connection |
+| `USER_GUIDE.md`, `DESIGN_SYSTEM.md` | Notes about the redesigned interface |
 
-1.  **Kloning Repositori:**
-    ```bash
-    git clone https://github.com/rhmatzeka/BankSampah.git
-    ```
-2.  **Siapkan Database:**
-      * Buat database baru (misal: `db_banksampah`).
-      * Impor file *schema* database yang ada di folder `database/` (jika tersedia).
-      * Konfigurasi koneksi database di file **`koneksi.php`** (atau sejenisnya).
-3.  **Tempatkan di Server:**
-    Pindahkan folder proyek ke direktori `htdocs` (jika menggunakan XAMPP).
-4.  **Akses:**
-    Akses proyek melalui *browser* Anda: `http://localhost/nama-repo-bank-sampah`.
+## Database tables
 
-*(Petunjuk ini mengasumsikan struktur dasar proyek PHP)*
-
------
-
-
-## 🤝 Kontribusi
-
-Kami menyambut baik kontribusi dari komunitas. Silakan *fork* repositori ini, buat *branch* baru, dan ajukan *Pull Request* untuk perbaikan *bug* atau penambahan fitur.
-
------
-
+`users` (customers), `admin`, `jenis_sampah` (waste types and prices), `setoran` (deposits), `penarikan` (withdrawals), `berita` (news)
